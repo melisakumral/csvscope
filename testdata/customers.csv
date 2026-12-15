@@ -1,0 +1,648 @@
+customer_id,name,email,age,country,signup_date,plan,monthly_spend,active,last_login
+1001,Firat Halic,firat.halic1@example.com,45,DE,2023-08-23,team,88.81,yes,2023-11-16 07:26:22
+1002,Ece Ozkan,ece.ozkan2@example.com,31,IT,2023-11-23,team,90.10,yes,2024-01-20 07:07:45
+1003,Mert Erdem,mert.erdem3@example.com,51,GB,2023-12-10,basic,17.56,yes,2024-01-29 05:12:21
+1004,Firat Ozkan,firat.ozkan4@example.com,31,US,2023-07-16,pro,33.66,yes,2023-08-20 07:12:06
+1005,Oya Cakir,oya.cakir5@example.com,24,US,2023-02-19,free,5.11,yes,2023-04-21 03:38:14
+1006,Firat Gunes,firat.gunes6@example.com,42,NL,2024-02-25,team,85.47,no,2024-06-17 14:03:15
+1007,Kaan Cakir,kaan.cakir7@example.com,51,NL,2023-05-14,free,3.16,yes,2023-08-20 16:16:31
+1008,Veli Tekin,veli.tekin8@example.com,34,DE,2023-04-27,free,14.16,yes,2023-08-02 15:35:52
+1009,Veli Polat,veli.polat9@example.com,66,GB,2023-10-24,basic,22.76,yes,2024-01-27 17:03:43
+1010,Umut Fidan,umut.fidan10@example.com,62,DE,2024-03-29,team,85.85,no,2024-06-19 13:35:20
+1011,Beril Ozkan,beril.ozkan11@example.com,55,US,2023-03-27,basic,16.03,yes,2023-07-18 16:18:18
+1012,Yaren Uslu,yaren.uslu12@example.com,43,IT,2023-04-15,free,7.19,yes,2023-04-26 09:35:48
+1013,Ada Kaya,ada.kaya13@example.com,23,IT,2023-05-03,pro,32.74,yes,2023-05-10 13:23:23
+1014,Selin Lacin,selin.lacin14@example.com,22,GB,2024-10-30,basic,21.51,yes,2025-02-11 15:24:40
+1015,Ilke Demir,ilke.demir15@example.com,57,GB,2023-06-12,free,11.21,yes,2023-07-04 08:10:30
+1016,Ilke Halic,ilke.halic16@example.com,45,GB,2023-05-12,free,14.70,yes,2023-08-29 07:06:03
+1017,Bora Ozkan,bora.ozkan17@example.com,34,US,2023-01-08,free,1.40,yes,2023-02-08 18:56:29
+1018,Bora Ince,bora.ince18@example.com,61,DE,2024-09-30,basic,21.40,yes,2024-11-19 03:43:58
+1019,Ilke Kaya,ilke.kaya19@example.com,32,DE,2024-07-29,team,85.03,yes,2024-11-14 06:30:25
+1020,Oya Lacin,oya.lacin20@example.com,50,ES,2024-08-17,basic,20.68,yes,2024-09-21 12:38:13
+1021,Nil Ince,nil.ince21@example.com,65,IT,2024-08-01,pro,29.77,no,2024-11-20 02:01:46
+1022,Zeki Polat,zeki.polat22@example.com,52,GB,2023-02-27,team,83.52,yes,2023-04-24 05:01:01
+1023,Selin Ozkan,selin.ozkan23@example.com,45,FR,2024-11-24,basic,18.45,yes,2025-02-27 18:38:58
+1024,Mert Ozkan,mert.ozkan24@example.com,23,US,2024-09-07,basic,18.70,yes,2024-11-27 08:39:53
+1025,Oya Halic,oya.halic25@example.com,45,NL,2024-03-10,team,85.51,yes,2024-03-13 23:57:30
+1026,Tuna Gunes,tuna.gunes26@example.com,44,ES,2023-12-27,team,87.73,yes,2024-01-01 21:54:00
+1027,Ada Ozkan,ada.ozkan27@example.com,39,NL,2024-05-08,free,3.14,yes,2024-06-19 05:00:24
+1028,Mert Ince,mert.ince28@example.com,50,US,2023-11-12,team,79.93,yes,2024-01-23 04:53:38
+1029,Arda Sahin,arda.sahin29@example.com,66,DE,2024-04-19,basic,15.29,yes,2024-07-01 22:24:19
+1030,Veli Halic,veli.halic30@example.com,44,GB,2023-12-27,pro,34.48,yes,2024-03-29 23:18:37
+1031,Firat Balci,firat.balci31@example.com,59,NL,2024-09-11,team,93.30,no,2024-09-27 20:27:04
+1032,Cem Kaya,cem.kaya32@example.com,60,TR,2023-06-24,free,4.94,yes,2023-09-29 17:36:06
+1033,Selin Yilmaz,selin.yilmaz33@example.com,54,DE,2024-11-28,free,3.08,yes,2024-12-24 10:13:39
+1034,Zeki Cakir,zeki.cakir34@example.com,58,DE,2024-02-21,pro,42.51,yes,2024-04-25 12:31:32
+1035,Ada Mutlu,ada.mutlu35@example.com,52,NL,2024-05-02,free,6.58,yes,2024-08-26 12:48:03
+1036,Mert Sahin,mert.sahin36@example.com,46,GB,2023-04-03,pro,43.19,yes,2023-04-25 20:55:58
+1037,Bora Gunes,bora.gunes37@example.com,64,ES,2023-01-07,pro,35.50,yes,2023-04-29 04:27:39
+1038,Mert Sahin,mert.sahin38@example.com,50,FR,2024-08-31,basic,23.44,yes,2024-09-19 02:25:36
+1039,Defne Ozkan,defne.ozkan39@example.com,34,DE,2024-04-25,free,1.68,no,2024-08-01 01:56:30
+1040,Ada Erdem,ada.erdem40@example.com,46,IT,2023-01-08,team,90.02,yes,2023-04-05 21:26:52
+1041,Cem Sahin,cem.sahin41@example.com,62,GB,2024-10-23,basic,22.80,yes,2024-11-05 10:07:41
+1042,Pelin Halic,pelin.halic42@example.com,32,FR,2023-04-13,pro,30.39,yes,2023-06-01 15:46:42
+1043,Kaan Aksoy,kaan.aksoy43@example.com,29,,2023-06-26,free,5.76,yes,2023-09-22 10:11:15
+1044,Arda Gunes,arda.gunes44@example.com,53,IT,2023-01-30,free,2.12,yes,2023-05-06 18:12:59
+1045,Ilke Aksoy,ilke.aksoy45@example.com,27,GB,2024-01-04,team,92.68,yes,2024-03-27 12:16:39
+1046,Zeki Cakir,zeki.cakir46@example.com,50,IT,2024-02-03,pro,40.46,yes,2024-03-02 13:23:09
+1047,Bora Uslu,bora.uslu47@example.com,48,TR,2024-05-03,pro,41.74,no,2024-08-19 06:13:16
+1048,Mert Ince,mert.ince48@example.com,58,FR,2024-01-02,pro,39.67,yes,2024-01-18 05:00:29
+1049,Hakan Fidan,hakan.fidan49@example.com,26,GB,2023-02-13,basic,17.17,yes,2023-05-16 00:02:53
+1050,Arda Mutlu,arda.mutlu50@example.com,55,DE,2024-07-28,basic,19.82,no,2024-08-02 16:37:19
+1051,Lale Ince,lale.ince51@example.com,43,IT,2023-10-22,basic,22.38,yes,2023-12-18 12:07:49
+1052,Arda Cakir,arda.cakir52@example.com,51,DE,2024-03-28,free,10.40,yes,2024-06-15 10:18:48
+1053,Selin Lacin,selin.lacin53@example.com,44,FR,2024-10-19,pro,32.52,no,2024-10-23 00:19:54
+1054,Ece Lacin,ece.lacin54@example.com,60,FR,2023-02-07,team,85.12,yes,2023-05-27 22:38:01
+1055,Nil Sahin,nil.sahin55@example.com,25,DE,2024-07-13,pro,30.24,yes,2024-07-24 04:34:09
+1056,Lale Vural,lale.vural56@example.com,44,DE,2024-11-15,team,80.56,no,2024-12-07 05:15:40
+1057,Rana Cakir,rana.cakir57@example.com,43,US,2023-03-07,team,80.52,yes,2023-05-06 05:37:20
+1058,Ada Lacin,ada.lacin58@example.com,56,US,2024-09-20,pro,37.79,yes,2024-12-07 01:46:10
+1059,Jale Halic,,52,DE,2023-04-17,free,10.94,no,2023-06-18 21:42:24
+1060,Nil Yilmaz,nil.yilmaz60@example.com,46,ES,2024-08-29,team,90.95,yes,2024-09-26 18:22:17
+1061,Beril Kaya,beril.kaya61@example.com,52,IT,2023-04-27,basic,14.64,yes,2023-06-19 16:38:00
+1062,Zeki Polat,zeki.polat62@example.com,27,IT,2023-09-05,basic,22.27,no,2023-12-16 15:13:25
+1063,Veli Cakir,veli.cakir63@example.com,65,NL,2024-10-24,pro,29.87,yes,2024-11-29 21:27:58
+1064,Kaan Fidan,kaan.fidan64@example.com,32,IT,2024-05-05,basic,23.43,no,2024-06-21 01:30:05
+1065,Rana Gunes,rana.gunes65@example.com,49,ES,2024-02-15,basic,21.77,yes,2024-03-06 04:29:03
+1066,Tuna Uslu,tuna.uslu66@example.com,62,IT,2024-10-09,basic,11.29,yes,2025-02-01 17:44:47
+1067,Umut Vural,umut.vural67@example.com,57,DE,2024-10-19,platinum,12.97,yes,2024-11-03 14:02:56
+1068,Ada Aksoy,ada.aksoy68@example.com,25,DE,2023-04-25,pro,34.95,no,2023-05-14 11:59:34
+1069,Bora Lacin,bora.lacin69@example.com,33,TR,2023-12-02,free,6.53,yes,2023-12-29 01:48:30
+1070,Pelin Uslu,pelin.uslu70@example.com,51,NL,2024-08-22,basic,19.01,yes,2024-09-08 16:17:59
+1071,Nil Ince,nil.ince71@example.com,,US,2024-05-05,free,9.80,yes,2024-06-17 21:33:09
+1072,Rana Sahin,rana.sahin72@example.com,27,GB,2024-01-15,pro,38.17,yes,2024-03-27 07:23:58
+1073,Defne Nalbant,defne.nalbant73@example.com,60,FR,2024-04-20,pro,39.30,yes,2024-07-05 05:41:17
+1074,Ada Vural,ada.vural74@example.com,46,FR,2024-09-01,pro,31.84,no,2024-12-10 01:28:46
+1075,Ada Demir,ada.demir75@example.com,64,FR,2024-10-31,basic,15.02,yes,2024-11-05 03:38:39
+1076,Tuna Ince,tuna.ince76@example.com,30,FR,2024-03-23,pro,36.05,no,2024-05-25 17:37:12
+1077,Pelin Uslu,pelin.uslu77@example.com,60,DE,2023-01-03,team,80.16,yes,2023-03-26 06:00:39
+1078,Arda Nalbant,arda.nalbant78@example.com,41,FR,2024-10-30,free,2.26,yes,2025-01-11 03:42:17
+1079,Zeki Tekin,zeki.tekin79@example.com,52,IT,2023-04-17,basic,9.27,yes,2023-06-06 06:21:00
+1080,Oya Polat,oya.polat80@example.com,33,GB,2024-10-21,free,11.31,yes,2025-02-03 08:06:26
+1081,Beril Erdem,beril.erdem81@example.com,33,DE,2024-10-09,basic,17.52,yes,2024-11-16 09:41:45
+1082,Zeki Sahin,zeki.sahin82@example.com,38,FR,2023-11-28,free,6.52,yes,2024-02-15 21:44:06
+1083,Pelin Demir,pelin.demir83@example.com,45,GB,2023-02-04,free,5.89,no,2023-03-25 11:52:13
+1084,Ada Fidan,ada.fidan84@example.com,42,NL,2024-02-10,team,93.00,yes,2024-03-20 03:24:36
+1085,Beril Kaya,beril.kaya85@example.com,58,FR,2024-10-16,pro,37.21,no,2025-01-12 15:26:30
+1086,Ada Nalbant,ada.nalbant86@example.com,48,,2023-04-20,pro,41.60,yes,2023-06-11 09:26:48
+1087,Hakan Yilmaz,hakan.yilmaz87@example.com,40,ES,2024-06-12,team,90.08,yes,2024-06-15 04:00:31
+1088,Cem Tekin,cem.tekin88@example.com,61,IT,2024-09-30,basic,17.96,yes,2024-11-08 17:16:46
+1089,Defne Ozkan,defne.ozkan89@example.com,37,US,07/01/2024,basic,13.77,yes,2024-03-12 14:58:45
+1090,Rana Nalbant,rana.nalbant90@example.com,58,US,2024-05-03,pro,39.40,yes,2024-07-11 05:27:42
+1091,Ilke Tekin,ilke.tekin91@example.com,34,FR,2024-11-28,free,6.44,yes,2025-01-01 10:42:01
+1092,Mert Lacin,mert.lacin92@example.com,62,DE,2023-08-09,team,90.29,yes,2023-09-19 17:51:00
+1093,Ilke Kaya,ilke.kaya93@example.com,31,TR,2024-02-15,pro,42.54,yes,2024-06-11 17:17:33
+1094,Arda Aksoy,arda.aksoy94@example.com,25,FR,2024-06-20,basic,22.07,yes,2024-09-13 14:31:08
+1095,Kaan Gunes,kaan.gunes95@example.com,30,GB,2024-09-01,basic,17.45,yes,2024-09-19 22:20:01
+1096,Lale Cakir,lale.cakir96@example.com,43,IT,2024-01-18,team,91.57,yes,2024-04-09 21:37:31
+1097,Pelin Vural,pelin-at-example.com,40,ES,2024-09-23,pro,41.47,no,2024-11-15 09:44:41
+1098,Yaren Polat,yaren.polat98@example.com,35,IT,2024-05-15,free,0.01,yes,2024-08-16 17:21:38
+1099,Bora Polat,bora.polat99@example.com,33,US,2024-03-04,basic,16.84,no,2024-05-19 12:21:05
+1100,Nil Lacin,nil.lacin100@example.com,37,NL,2024-08-03,team,79.96,yes,2024-10-26 05:06:20
+1101,Mert Kaya,mert.kaya101@example.com,42,IT,2024-10-07,team,n/a,yes,2025-01-11 06:24:04
+1102,Nil Erdem,nil.erdem102@example.com,34,DE,2023-03-15,basic,19.70,yes,2023-05-06 11:36:22
+1103,Veli Halic,veli.halic103@example.com,35,NL,2023-09-10,team,84.35,yes,2023-10-09 09:49:32
+1104,Defne Ince,defne.ince104@example.com,36,US,2023-01-17,free,8.07,yes,2023-02-25 17:51:51
+1105,Hakan Polat,hakan.polat105@example.com,59,TR,2024-08-07,free,10.51,no,2024-08-24 00:36:51
+1106,Cem Aksoy,cem.aksoy106@example.com,28,IT,2024-02-13,free,10.99,yes,2024-02-28 00:48:55
+1107,Gul Ozkan,gul.ozkan107@example.com,59,ES,2024-03-27,free,0.29,yes,2024-07-07 02:23:00
+1108,Kaan Erdem,kaan.erdem108@example.com,63,DE,2024-04-03,team,79.64,yes,2024-04-19 21:17:28
+1109,Ada Sahin,ada.sahin109@example.com,55,US,2024-05-25,free,13.05,yes,2024-06-13 18:00:18
+1110,Nil Aksoy,nil.aksoy110@example.com,47,NL,2024-09-28,pro,30.66,yes,2024-12-29 14:17:23
+1111,Bora Ince,bora.ince111@example.com,41,DE,2024-11-27,free,6.43,yes,2024-12-18 14:54:14
+1112,Beril Lacin,beril.lacin112@example.com,44,US,2024-08-13,basic,17.16,yes,2024-08-13 03:28:49
+1113,Tuna Vural,tuna.vural113@example.com,N/A,ES,2023-06-28,free,3.97,no,2023-08-08 16:07:23
+1114,Selin Kaya,selin.kaya114@example.com,30,FR,2023-10-20,basic,14.85,yes,2023-11-20 12:51:13
+1115,Bora Balci,bora.balci115@example.com,47,NL,2023-07-18,basic,23.94,no,2023-11-04 03:42:52
+1116,Kaan Ince,kaan.ince116@example.com,28,TR,2024-11-09,free,2.93,yes,2024-12-14 19:29:06
+1117,Nil Demir,nil.demir117@example.com,55,US,2023-02-14,team,79.95,yes,2023-05-14 12:13:53
+1118,Lale Tekin,,40,IT,2024-05-15,pro,36.93,yes,2024-06-17 17:17:34
+1119,Defne Kaya,defne.kaya119@example.com,22,NL,2023-04-23,basic,17.18,no,2023-07-28 19:54:54
+1120,Lale Lacin,lale.lacin120@example.com,66,IT,2024-08-20,basic,21.22,yes,2024-10-29 20:24:37
+1121,Ada Balci,ada.balci121@example.com,34,TR,2023-04-27,basic,17.16,yes,2023-07-15 05:19:23
+1121,Ada Balci,ada.balci121@example.com,34,TR,2023-04-27,basic,17.16,yes,2023-07-15 05:19:23
+1122,Oya Kaya,oya.kaya122@example.com,38,US,2023-06-25,team,86.24,yes,2023-06-28 01:34:59
+1123,Nil Ozkan,nil.ozkan123@example.com,53,NL,2024-05-31,team,88.07,yes,2024-06-26 10:09:41
+1124,Yaren Gunes,yaren.gunes124@example.com,53,ES,2023-09-12,free,11.46,yes,2023-11-17 19:22:16
+1125,Ada Gunes,ada.gunes125@example.com,51,TR,2024-04-05,basic,9.26,no,2024-07-01 13:46:14
+1126,Pelin Polat,pelin.polat126@example.com,65,US,2023-08-23,team,83.54,yes,2023-11-27 01:11:25
+1127,Rana Ozkan,rana.ozkan127@example.com,abc,IT,2024-09-11,team,80.98,yes,2024-10-30 23:37:09
+1128,Bora Balci,bora.balci128@example.com,46,DE,2024-06-19,basic,23.56,yes,2024-06-29 16:50:08
+1129,Jale Ince,jale.ince129@example.com,28,,2023-12-21,basic,18.99,yes,2023-12-31 13:52:58
+1130,Rana Halic,rana.halic130@example.com,39,NL,2023-09-05,basic,10.19,yes,2023-10-28 04:43:14
+1131,Ece Ozkan,ece.ozkan131@example.com,45,GB,2023-01-01,pro,35.47,yes,2023-04-16 15:42:01
+1132,Nil Ince,nil.ince132@example.com,61,DE,2024-04-22,basic,16.80,yes,2024-06-26 12:00:06
+1133,Kaan Sahin,kaan.sahin133@example.com,65,US,2024-08-18,free,7.04,no,2024-12-03 08:34:43
+1134,Umut Uslu,umut.uslu134@example.com,32,ES,2023-05-23,platinum,31.05,yes,2023-08-19 16:21:06
+1135,Yaren Cakir,yaren.cakir135@example.com,37,DE,2024-08-08,pro,35.38,no,2024-11-14 07:20:38
+1136,Beril Fidan,beril.fidan136@example.com,43,US,2024-07-20,pro,35.33,no,2024-09-21 11:33:18
+1137,Arda Balci,arda.balci137@example.com,62,ES,2024-03-11,team,93.61,maybe,2024-04-27 02:49:02
+1138,Lale Lacin,lale.lacin138@example.com,32,TR,2023-06-03,pro,40.37,yes,2023-06-12 05:55:16
+1139,Yaren Demir,yaren.demir139@example.com,27,DE,2024-01-23,basic,10.82,yes,2024-02-19 02:17:00
+1140,Gul Uslu,gul.uslu140@example.com,37,IT,2023-11-27,team,84.15,yes,2024-03-01 20:30:44
+1141,Jale Yilmaz,jale.yilmaz141@example.com,24,GB,2023-09-29,team,88.85,yes,2024-01-01 17:37:54
+1142,Cem Gunes,cem.gunes142@example.com,,FR,2023-12-23,team,93.92,yes,2024-03-26 05:28:45
+1143,Beril Ozkan,beril.ozkan143@example.com,39,FR,2024-09-02,pro,29.54,yes,2024-09-04 17:56:54
+1144,Ece Tekin,ece.tekin144@example.com,37,GB,2023-12-11,free,5.65,yes,2024-02-05 01:00:10
+1145,Tuna Tekin,tuna.tekin145@example.com,52,GB,2024-03-08,team,87.43,no,2024-04-09 01:33:51
+1146,Cem Ince,cem.ince146@example.com,35,TR,2024-02-02,team,85.01,yes,2024-03-05 00:17:24
+1147,Hakan Ozkan,hakan.ozkan147@example.com,26,IT,2023-10-06,team,89.14,yes,2023-12-11 11:58:41
+1148,Ada Tekin,ada.tekin148@example.com,58,IT,2024-11-06,pro,36.32,yes,2024-11-23 02:15:29
+1149,Mert Kaya,mert.kaya149@example.com,58,DE,2024-06-25,team,90.64,no,2024-08-23 11:53:52
+1150,Oya Fidan,oya.fidan150@example.com,45,US,2023-03-30,team,85.50,yes,2023-06-31 10:00:00
+1151,Nil Aksoy,nil@example,44,ES,2023-05-21,team,85.65,no,2023-07-29 18:10:57
+1152,Hakan Cakir,hakan.cakir152@example.com,53,TR,2023-04-20,free,5.00,yes,2023-05-31 22:14:41
+1153,Yaren Erdem,yaren.erdem153@example.com,46,US,2024-01-26,pro,31.04,no,2024-04-25 02:16:19
+1154,Defne Kaya,defne.kaya154@example.com,64,TR,2024-06-01,free,14.16,yes,2024-07-19 05:02:55
+1155,Ada Aksoy,ada.aksoy155@example.com,37,FR,2024-07-29,free,12.67,yes,2024-10-13 11:57:38
+1156,Hakan Polat,hakan.polat156@example.com,26,NL,2023-03-29,basic,20.88,yes,2023-05-14 08:25:59
+1157,Arda Mutlu,arda.mutlu157@example.com,32,IT,2023-01-15,basic,21.49,yes,2023-03-21 18:33:36
+1158,Yaren Sahin,yaren.sahin158@example.com,47,US,2023-10-24,basic,16.85,yes,2023-12-16 22:15:31
+1159,Selin Kaya,selin.kaya159@example.com,63,IT,2023-10-20,team,88.68,no,2024-02-06 11:14:55
+1160,Gul Gunes,gul.gunes160@example.com,41,IT,2023-08-06,basic,10.50,yes,2023-09-27 01:12:05
+1161,Firat Mutlu,firat.mutlu161@example.com,26,IT,2024-09-20,team,93.38,yes,2024-10-06 21:15:09
+1162,Tuna Uslu,tuna.uslu162@example.com,24,FR,2023-11-29,free,2.73,yes,2024-01-26 07:03:01
+1163,Yaren Halic,yaren.halic163@example.com,66,TR,2023-09-11,free,6.45,yes,2024-01-03 09:49:47
+1164,Veli Cakir,veli.cakir164@example.com,24,FR,2024-01-04,team,86.58,yes,2024-02-16 13:18:18
+1165,Umut Polat,umut.polat165@example.com,47,NL,2023-07-22,team,83.00,yes,2023-07-24 14:28:44
+1166,Ece Erdem,ece.erdem166@example.com,53,GB,2024-05-31,pro,35.62,yes,2024-08-24 14:11:04
+1167,Hakan Ozkan,hakan.ozkan167@example.com,35,FR,2024-01-06,team,92.58,yes,2024-02-08 08:59:22
+1168,Selin Sahin,selin.sahin168@example.com,56,GB,2024-06-29,basic,16.90,yes,2024-10-05 07:29:11
+1169,Pelin Lacin,pelin.lacin169@example.com,52,NL,2024-01-18,pro,36.97,yes,2024-03-22 10:36:29
+1170,Ada Mutlu,ada.mutlu170@example.com,55,DE,2024-04-05,pro,39.83,yes,2024-07-18 10:12:33
+1171,Arda Uslu,arda.uslu171@example.com,56,NL,2024-06-09,team,91.50,yes,2024-06-13 13:52:05
+1172,Kaan Kaya,kaan.kaya172@example.com,23,,2024-11-13,free,11.36,yes,2024-12-04 14:05:26
+1173,Yaren Vural,yaren.vural173@example.com,54,NL,2024-10-07,team,80.99,yes,2024-12-15 15:36:40
+1174,Beril Vural,beril.vural174@example.com,49,GB,2024-01-12,free,9.74,yes,2024-02-09 17:00:04
+1175,Tuna Sahin,tuna.sahin175@example.com,29,FR,2023-11-30,team,82.52,yes,2023-12-14 09:30:12
+1176,Ada Cakir,ada.cakir176@example.com,28,DE,2024-03-17,basic,22.03,yes,2024-03-27 19:40:35
+1177,Arda Mutlu,,38,GB,2023-07-29,team,91.44,yes,2023-08-08 04:57:34
+1178,Ada Nalbant,ada.nalbant178@example.com,64,FR,14/03/2024,team,92.47,yes,2024-03-21 08:27:07
+1179,Ilke Fidan,ilke.fidan179@example.com,43,NL,2023-11-10,team,86.24,yes,2024-02-04 00:51:47
+1180,Hakan Aksoy,hakan.aksoy180@example.com,48,ES,2024-09-21,pro,41.32,no,2025-01-01 01:40:32
+1181,Arda Aksoy,arda.aksoy181@example.com,59,FR,2024-11-08,team,84.32,yes,2025-02-04 15:27:04
+1182,Firat Nalbant,firat.nalbant182@example.com,33,FR,2023-05-14,basic,18.72,no,2023-09-05 14:11:27
+1183,Pelin Gunes,pelin.gunes183@example.com,59,TR,2023-04-02,free,2.40,yes,2023-06-19 15:31:25
+1184,Selin Mutlu,selin.mutlu184@example.com,28,GB,2023-04-24,free,13.95,yes,2023-08-20 02:50:40
+1185,Gul Sahin,gul.sahin185@example.com,62,IT,2023-07-17,free,13.00,yes,2023-10-14 00:43:03
+1186,Mert Sahin,mert.sahin186@example.com,59,DE,2024-05-14,team,92.30,yes,2024-08-25 02:07:45
+1187,Yaren Ozkan,yaren.ozkan187@example.com,29,ES,2024-01-23,team,91.95,no,2024-02-26 08:37:36
+1188,Ece Balci,ece.balci188@example.com,41,FR,2024-11-22,team,92.77,yes,2024-12-14 14:36:02
+1189,Beril Sahin,beril.sahin189@example.com,41,TR,2023-05-08,basic,19.80,yes,2023-08-27 21:28:31
+1190,Defne Halic,defne.halic190@example.com,42,IT,2024-06-01,team,91.29,yes,2024-08-21 09:15:16
+1191,Selin Aksoy,selin.aksoy191@example.com,31,TR,2024-02-14,pro,29.91,yes,2024-06-01 09:57:20
+1192,Lale Yilmaz,lale.yilmaz192@example.com,43,FR,2023-11-03,pro,43.60,no,2023-11-09 06:46:19
+1193,Jale Tekin,jale.tekin193@example.com,55,IT,2023-07-10,basic,21.62,yes,2023-09-23 13:04:44
+1194,Bora Vural,bora-at-example.com,23,GB,2023-09-18,free,12.85,yes,2023-10-03 07:21:06
+1195,Nil Ince,nil.ince195@example.com,27,DE,2024-06-15,free,6.04,yes,2024-09-25 04:37:07
+1196,Oya Erdem,oya.erdem196@example.com,64,ES,2023-08-21,pro,41.21,yes,2023-10-14 01:57:28
+1197,Lale Balci,lale.balci197@example.com,63,FR,2023-08-25,team,80.30,yes,2023-11-15 15:43:07
+1198,Cem Kaya,cem.kaya198@example.com,59,NL,2023-10-02,free,9.85,yes,2024-01-07 17:21:22
+1199,Zeki Kaya,zeki.kaya199@example.com,50,TR,2023-01-22,pro,35.79,yes,2023-03-21 08:58:04
+1200,Veli Uslu,veli.uslu200@example.com,34,NL,2023-07-13,basic,19.63,yes,2023-09-28 05:53:44
+1201,Beril Polat,beril.polat201@example.com,31,IT,2023-08-18,platinum,85.55,yes,2023-12-05 04:15:39
+1202,Ilke Cakir,ilke.cakir202@example.com,63,IT,2023-10-10,free,n/a,no,2023-12-08 18:49:51
+1203,Hakan Gunes,hakan.gunes203@example.com,62,DE,2023-10-31,basic,9.68,no,2023-12-14 23:09:21
+1204,Firat Fidan,firat.fidan204@example.com,64,IT,2024-07-15,free,8.96,yes,2024-07-16 12:31:22
+1205,Kaan Lacin,kaan.lacin205@example.com,30,ES,2023-01-23,basic,13.01,yes,2023-04-15 01:58:40
+1206,Jale Sahin,jale.sahin206@example.com,48,ES,2024-04-22,free,1.38,yes,2024-08-09 16:29:59
+1207,Umut Nalbant,umut.nalbant207@example.com,28,NL,2023-08-31,pro,41.52,yes,2023-09-09 22:27:43
+1208,Kaan Demir,kaan.demir208@example.com,59,US,2023-09-12,pro,43.95,no,2023-11-25 07:07:48
+1209,Veli Erdem,veli.erdem209@example.com,57,FR,2024-03-05,team,89.79,yes,2024-03-12 21:36:55
+1210,Oya Sahin,oya.sahin210@example.com,62,IT,2023-12-13,team,90.63,yes,
+1211,Kaan Vural,kaan.vural211@example.com,56,DE,2023-06-06,pro,29.85,yes,
+1212,Mert Kaya,mert.kaya212@example.com,27,US,2023-05-28,basic,17.92,yes,
+1213,Pelin Nalbant,pelin.nalbant213@example.com,,GB,2024-02-20,pro,29.35,yes,
+1214,Jale Ozkan,jale.ozkan214@example.com,23,GB,2024-02-24,basic,9.94,no,
+1215,Ece Balci,ece.balci215@example.com,38,,2023-05-02,basic,21.39,yes,
+1216,Nil Uslu,nil.uslu216@example.com,28,DE,2024-11-01,basic,15.90,yes,
+1217,Veli Halic,veli.halic217@example.com,36,FR,2023-06-28,team,85.18,yes,
+1218,Ada Aksoy,ada.aksoy218@example.com,53,ES,2023-01-31,basic,17.49,yes,
+1219,Beril Vural,beril.vural219@example.com,64,NL,2024-09-15,team,89.59,yes,
+1220,Oya Vural,oya.vural220@example.com,30,ES,2023-11-26,free,14.80,no,
+1221,Ilke Lacin,ilke.lacin221@example.com,49,NL,2023-07-28,free,9.56,no,
+1222,Cem Vural,cem.vural222@example.com,22,IT,2023-01-07,basic,99999.00,no,
+1223,Bora Sahin,bora.sahin223@example.com,36,GB,2023-05-18,free,6.60,yes,
+1224,Veli Aksoy,veli.aksoy224@example.com,51,NL,2024-10-06,basic,13.11,yes,
+1225,Beril Cakir,beril.cakir225@example.com,54,NL,2023-05-18,basic,20.52,no,
+1226,Arda Yilmaz,arda.yilmaz226@example.com,N/A,DE,2024-09-26,team,85.60,yes,
+1227,Nil Ince,nil.ince227@example.com,56,GB,2023-09-14,pro,30.00,yes,
+1228,Zeki Fidan,zeki.fidan228@example.com,36,US,2024-08-21,pro,37.44,yes,
+1229,Oya Sahin,oya.sahin229@example.com,48,FR,2024-11-02,team,89.05,yes,
+1230,Oya Balci,oya.balci230@example.com,24,NL,2023-08-30,free,10.42,yes,
+1231,Umut Demir,umut.demir231@example.com,61,FR,2023-08-31,pro,32.05,yes,
+1232,Veli Mutlu,veli.mutlu232@example.com,33,IT,2023-05-14,free,2.34,no,
+1233,Pelin Tekin,pelin.tekin233@example.com,38,DE,2024-07-22,free,4.85,yes,
+1234,Kaan Aksoy,kaan.aksoy234@example.com,49,FR,2023-03-31,free,11.96,yes,
+1235,Rana Vural,rana.vural235@example.com,62,ES,2023-10-29,free,8.48,yes,
+1236,Veli Halic,,64,US,2024-04-18,pro,33.95,yes,
+1237,Rana Uslu,rana.uslu237@example.com,55,FR,2024-05-20,pro,29.18,yes,
+1238,Ada Halic,ada.halic238@example.com,23,IT,2023-06-11,pro,38.22,yes,
+1239,Rana Vural,rana.vural239@example.com,66,NL,2024-08-24,free,7.34,yes,
+1240,Yaren Halic,yaren.halic240@example.com,48,DE,2024-05-04,pro,38.84,yes,
+1241,Selin Uslu,selin.uslu241@example.com,38,IT,2024-05-31,basic,9.35,yes,
+1242,Nil Halic,nil.halic242@example.com,59,US,2023-09-04,team,80.46,no,
+1243,Tuna Erdem,tuna.erdem243@example.com,49,TR,2023-10-18,basic,9.64,yes,
+1244,Tuna Cakir,tuna.cakir244@example.com,34,FR,2024-11-06,basic,17.82,yes,
+1245,Umut Tekin,umut.tekin245@example.com,64,TR,2023-09-12,basic,17.09,yes,
+1246,Mert Cakir,mert.cakir246@example.com,48,FR,2023-07-03,pro,38.70,yes,
+1247,Ilke Ince,ilke.ince247@example.com,54,NL,2024-05-28,free,10.90,yes,
+1248,Ilke Demir,ilke.demir248@example.com,30,US,2023-07-10,free,3.90,yes,
+1249,Firat Fidan,firat.fidan249@example.com,25,IT,2024-08-15,pro,29.36,no,
+1250,Kaan Cakir,kaan.cakir250@example.com,27,FR,2024-07-01,basic,23.46,yes,
+1251,Rana Vural,rana.vural251@example.com,34,GB,2023-04-12,basic,15.18,yes,
+1252,Defne Erdem,defne.erdem252@example.com,48,TR,2024-07-10,pro,33.14,yes,
+1253,Veli Uslu,veli.uslu253@example.com,49,GB,2023-01-04,basic,19.30,yes,
+1254,Lale Nalbant,lale.nalbant254@example.com,abc,US,2023-12-25,team,84.85,no,
+1255,Veli Lacin,veli.lacin255@example.com,25,IT,2023-03-29,free,5.36,yes,
+1256,Pelin Fidan,pelin.fidan256@example.com,47,TR,2023-05-30,team,86.72,yes,
+1257,Selin Gunes,selin.gunes257@example.com,29,DE,2023-10-05,free,10.26,yes,
+1258,Oya Polat,oya.polat258@example.com,33,,2023-05-20,basic,12.41,yes,
+1259,Zeki Lacin,zeki.lacin259@example.com,53,US,2024-10-25,free,7.92,no,
+1260,Veli Ince,veli.ince260@example.com,30,IT,2023-01-24,pro,29.10,yes,
+1261,Cem Cakir,cem.cakir261@example.com,43,TR,2024-07-30,free,14.47,yes,
+1261,Cem Cakir,cem.cakir261@example.com,43,TR,2024-07-30,free,14.47,yes,
+1262,Umut Lacin,umut.lacin262@example.com,46,TR,2023-11-17,free,10.71,yes,
+1263,Zeki Halic,zeki.halic263@example.com,39,GB,2024-10-28,basic,19.09,yes,
+1264,Veli Balci,veli.balci264@example.com,61,US,2024-04-11,team,84.97,yes,
+1265,Mert Mutlu,mert.mutlu265@example.com,50,TR,2023-12-07,basic,15.81,yes,
+1266,Bora Ozkan,bora.ozkan266@example.com,24,FR,2023-08-09,team,86.81,yes,
+1267,Defne Ince,defne.ince267@example.com,37,NL,06/05/2023,basic,12.92,no,
+1268,Tuna Aksoy,tuna.aksoy268@example.com,59,TR,2023-08-09,platinum,30.04,yes,
+1269,Kaan Demir,kaan.demir269@example.com,44,FR,2024-05-11,basic,9.82,no,
+1270,Mert Balci,mert.balci270@example.com,38,GB,2024-07-29,pro,39.65,yes,
+1271,Rana Tekin,rana.tekin271@example.com,43,IT,2023-05-16,team,90.99,yes,
+1272,Pelin Mutlu,pelin.mutlu272@example.com,23,GB,2024-01-22,team,85.59,no,
+1273,Firat Fidan,firat.fidan273@example.com,38,GB,2024-09-21,team,87.68,yes,
+1274,Tuna Halic,tuna.halic274@example.com,36,TR,2023-06-21,basic,22.95,maybe,
+1275,Cem Ozkan,cem.ozkan275@example.com,51,ES,2023-12-08,team,81.26,yes,
+1276,Kaan Yilmaz,kaan.yilmaz276@example.com,50,TR,2023-02-27,free,0.94,no,
+1277,Ilke Lacin,ilke.lacin277@example.com,58,IT,2024-02-05,pro,34.29,yes,
+1278,Lale Erdem,lale.erdem278@example.com,33,IT,2024-11-07,pro,39.88,yes,
+1279,Zeki Uslu,zeki.uslu279@example.com,27,TR,2023-01-27,free,1.75,yes,
+1280,Veli Polat,veli.polat280@example.com,23,DE,2024-05-06,free,8.90,no,
+1281,Umut Ozkan,umut.ozkan281@example.com,51,NL,2024-10-24,pro,43.58,no,
+1282,Ada Yilmaz,ada.yilmaz282@example.com,34,US,2023-03-12,pro,34.77,yes,
+1283,Ada Polat,ada.polat283@example.com,58,FR,2023-10-02,basic,16.53,yes,
+1284,Nil Fidan,nil.fidan284@example.com,,US,2024-11-02,free,1.57,yes,
+1285,Rana Kaya,rana.kaya285@example.com,60,DE,2023-05-31,free,4.55,no,
+1286,Firat Balci,firat.balci286@example.com,30,NL,2023-03-10,free,3.16,yes,
+1287,Gul Uslu,gul.uslu287@example.com,63,TR,2024-08-02,free,0.62,yes,
+1288,Firat Vural,firat.vural288@example.com,48,IT,2024-02-05,free,5.81,no,
+1289,Mert Gunes,mert.gunes289@example.com,65,FR,2023-11-12,team,84.89,yes,
+1290,Lale Sahin,lale.sahin290@example.com,41,FR,2023-05-10,team,87.76,yes,
+1291,Kaan Kaya,kaan-at-example.com,27,TR,2024-10-20,pro,33.48,yes,2024-12-13 09:57:02
+1292,Zeki Aksoy,zeki.aksoy292@example.com,63,TR,2024-06-21,pro,37.73,yes,2024-09-15 09:23:42
+1293,Umut Halic,umut.halic293@example.com,34,NL,2023-10-04,team,85.37,yes,2023-12-07 17:32:43
+1294,Ada Kaya,ada.kaya294@example.com,54,IT,2023-03-21,team,86.25,yes,2023-04-19 10:53:10
+1295,Hakan Ozkan,,25,TR,2023-09-12,free,10.62,yes,2023-10-21 04:53:11
+1296,Nil Cakir,nil.cakir296@example.com,62,IT,2024-01-29,team,83.30,yes,2024-01-30 09:41:33
+1297,Firat Aksoy,firat.aksoy297@example.com,36,FR,2024-11-10,free,14.64,yes,2025-01-29 18:12:42
+1298,Hakan Cakir,hakan.cakir298@example.com,32,IT,2024-07-09,basic,21.98,yes,2024-10-09 21:39:20
+1299,Selin Gunes,selin.gunes299@example.com,55,IT,2024-09-09,basic,19.20,no,2024-09-21 12:13:36
+1300,Tuna Lacin,tuna.lacin300@example.com,57,IT,2024-05-05,basic,21.63,yes,2024-06-07 14:19:15
+1301,Mert Polat,mert.polat301@example.com,59,,2024-04-28,pro,40.49,yes,2024-07-01 03:36:05
+1302,Zeki Mutlu,zeki@example,48,ES,2023-02-03,basic,10.16,yes,2023-05-23 04:04:39
+1303,Umut Polat,umut.polat303@example.com,39,IT,2024-05-28,free,n/a,yes,2024-07-17 03:49:48
+1304,Zeki Cakir,zeki.cakir304@example.com,34,GB,2024-04-06,basic,11.93,yes,2024-05-09 09:06:41
+1305,Rana Ozkan,rana.ozkan305@example.com,65,ES,2024-07-05,basic,18.30,yes,2024-08-25 09:07:22
+1306,Gul Fidan,gul.fidan306@example.com,49,GB,2024-01-30,pro,31.13,yes,2024-04-03 05:05:05
+1307,Selin Erdem,selin.erdem307@example.com,44,FR,2023-09-14,pro,38.95,yes,2023-10-03 09:59:24
+1308,Oya Tekin,oya.tekin308@example.com,65,NL,2024-06-10,pro,33.26,yes,2024-09-30 11:09:49
+1309,Tuna Lacin,tuna.lacin309@example.com,52,FR,2024-06-28,pro,39.61,yes,2024-09-21 13:07:10
+1310,Ada Erdem,ada.erdem310@example.com,28,IT,2023-11-14,pro,36.20,yes,2024-02-08 14:16:30
+1311,Bora Ince,bora.ince311@example.com,51,TR,2023-09-10,pro,38.24,yes,2023-10-17 02:36:18
+1312,Jale Lacin,jale.lacin312@example.com,34,IT,2023-04-07,basic,23.03,yes,2023-05-08 23:48:56
+1313,Pelin Polat,pelin.polat313@example.com,41,ES,2023-08-19,team,80.23,yes,2023-11-24 11:16:47
+1314,Pelin Erdem,pelin.erdem314@example.com,31,ES,2023-09-10,basic,10.62,yes,2023-11-26 18:19:43
+1315,Ada Tekin,ada.tekin315@example.com,42,DE,2024-08-22,free,11.12,yes,2024-10-07 15:06:58
+1316,Umut Balci,umut.balci316@example.com,53,IT,2023-01-31,free,14.50,no,2023-03-19 02:16:51
+1317,Ece Kaya,ece.kaya317@example.com,38,GB,2024-05-30,free,13.23,yes,2024-07-07 22:29:41
+1318,Jale Nalbant,jale.nalbant318@example.com,34,IT,2023-05-11,basic,17.95,yes,2023-07-02 16:40:15
+1319,Ilke Tekin,ilke.tekin319@example.com,44,US,2023-09-26,basic,23.75,no,2023-11-19 17:32:53
+1320,Kaan Gunes,kaan.gunes320@example.com,59,IT,2023-10-11,team,79.69,yes,2024-01-07 02:25:14
+1321,Nil Polat,nil.polat321@example.com,45,NL,2023-09-17,team,87.02,yes,2024-01-03 15:09:41
+1322,Veli Kaya,veli.kaya322@example.com,40,FR,2024-02-01,pro,35.58,yes,2024-05-05 17:45:31
+1323,Umut Tekin,umut.tekin323@example.com,36,DE,2023-10-31,pro,39.39,yes,2023-11-30 02:41:22
+1324,Firat Vural,firat.vural324@example.com,36,TR,2024-11-16,free,11.22,yes,2024-12-21 11:00:23
+1325,Lale Mutlu,lale.mutlu325@example.com,32,NL,2023-01-14,pro,36.24,yes,2023-02-13 08:13:20
+1326,Ada Erdem,ada.erdem326@example.com,60,FR,2023-07-15,basic,17.95,no,2023-08-14 11:59:50
+1327,Yaren Erdem,yaren.erdem327@example.com,46,IT,2024-07-08,team,91.95,yes,2024-10-24 18:39:19
+1328,Hakan Mutlu,hakan.mutlu328@example.com,64,FR,2024-05-23,basic,18.09,yes,2024-06-13 13:13:21
+1329,Rana Fidan,rana.fidan329@example.com,38,GB,2023-11-23,free,8.68,yes,2023-12-11 13:21:01
+1330,Jale Ozkan,jale.ozkan330@example.com,64,GB,2024-03-21,basic,19.10,no,2024-06-28 21:24:10
+1331,Gul Fidan,gul.fidan331@example.com,57,US,2024-11-29,free,7.89,yes,2025-03-13 00:37:00
+1332,Selin Gunes,selin.gunes332@example.com,57,US,2023-01-20,free,7.84,yes,2023-02-19 19:59:54
+1333,Yaren Cakir,yaren.cakir333@example.com,250,GB,2024-08-15,pro,36.16,yes,2024-09-28 17:54:41
+1334,Umut Demir,umut.demir334@example.com,61,FR,2024-09-08,free,9.65,yes,2024-11-10 00:10:55
+1335,Lale Ozkan,lale.ozkan335@example.com,39,TR,2023-03-01,platinum,20.78,yes,2023-03-01 19:07:23
+1336,Bora Lacin,bora.lacin336@example.com,52,NL,2024-05-19,free,1.36,yes,2024-07-19 09:18:39
+1337,Ece Gunes,ece.gunes337@example.com,36,ES,2023-03-03,basic,17.80,yes,2023-05-16 13:36:43
+1338,Arda Demir,arda.demir338@example.com,36,ES,2023-03-31,free,7.08,yes,2023-06-16 00:04:54
+1339,Beril Fidan,beril.fidan339@example.com,N/A,GB,2023-03-05,free,7.13,yes,2023-05-17 01:51:12
+1340,Veli Kaya,veli.kaya340@example.com,52,FR,2023-12-22,free,9.95,yes,2024-04-07 23:14:38
+1341,Umut Vural,umut.vural341@example.com,33,IT,2023-03-22,basic,15.77,no,2023-03-26 10:13:23
+1342,Bora Yilmaz,bora.yilmaz342@example.com,26,DE,2024-04-08,pro,39.83,yes,2024-04-10 21:22:49
+1343,Rana Cakir,rana.cakir343@example.com,38,DE,2023-05-01,basic,10.65,yes,2023-05-17 06:35:25
+1344,Veli Yilmaz,veli.yilmaz344@example.com,42,,2023-02-09,free,7.46,yes,2023-06-04 22:30:54
+1345,Firat Sahin,firat.sahin345@example.com,41,ES,2023-07-30,free,13.99,yes,2023-10-19 15:23:46
+1346,Nil Vural,nil.vural346@example.com,50,DE,2024-11-19,basic,23.22,no,2025-02-20 13:02:34
+1347,Nil Erdem,nil.erdem347@example.com,54,US,2023-10-16,free,2.39,yes,2024-01-08 17:18:58
+1348,Rana Tekin,rana.tekin348@example.com,33,DE,2023-03-08,basic,20.55,no,2023-04-17 17:53:17
+1349,Selin Gunes,selin.gunes349@example.com,24,DE,2024-05-28,basic,21.21,yes,2024-09-20 21:57:44
+1350,Defne Demir,defne.demir350@example.com,23,TR,2024-03-02,team,86.10,yes,2024-03-25 13:13:41
+1351,Pelin Fidan,pelin.fidan351@example.com,45,GB,2024-01-08,team,92.04,yes,2024-03-04 12:45:46
+1352,Kaan Gunes,kaan.gunes352@example.com,33,GB,2024-08-20,basic,9.69,no,2024-10-14 19:46:01
+1353,Beril Mutlu,beril.mutlu353@example.com,65,FR,2024-04-13,team,83.27,yes,2024-05-05 18:38:21
+1354,Pelin Yilmaz,,66,US,2024-05-04,free,3.03,no,2024-07-11 12:41:47
+1355,Yaren Ozkan,yaren.ozkan355@example.com,,TR,2024-01-02,team,87.83,yes,2024-04-01 01:46:33
+1356,Pelin Halic,pelin.halic356@example.com,24,TR,13/05/2023,pro,34.25,yes,2023-07-01 01:43:11
+1357,Veli Polat,veli.polat357@example.com,28,GB,2024-02-10,free,11.84,yes,2024-05-27 23:51:45
+1358,Ece Yilmaz,ece.yilmaz358@example.com,37,DE,2023-10-11,free,5.75,no,2023-10-21 13:52:58
+1359,Veli Halic,veli.halic359@example.com,32,IT,2024-01-08,team,80.59,yes,2024-02-25 00:21:44
+1360,Yaren Balci,yaren.balci360@example.com,49,FR,2024-10-09,pro,34.06,yes,2024-10-22 08:22:36
+1361,Arda Tekin,arda.tekin361@example.com,23,TR,2023-05-18,team,80.74,no,2023-07-22 03:54:53
+1362,Ece Yilmaz,ece.yilmaz362@example.com,22,ES,2024-02-27,basic,22.60,yes,2024-02-29 19:55:33
+1363,Ilke Uslu,ilke.uslu363@example.com,57,NL,2023-11-20,team,89.46,yes,2024-03-17 23:48:55
+1364,Veli Gunes,veli.gunes364@example.com,41,US,2023-10-17,basic,21.92,yes,2023-10-27 05:24:11
+1365,Bora Vural,bora.vural365@example.com,28,TR,2024-08-03,pro,41.06,yes,2024-09-16 15:29:32
+1366,Arda Kaya,arda.kaya366@example.com,28,TR,2024-07-21,pro,37.17,yes,2024-08-01 00:07:50
+1367,Firat Erdem,firat.erdem367@example.com,44,FR,2023-09-03,basic,10.79,yes,2023-10-01 23:48:03
+1368,Pelin Uslu,pelin.uslu368@example.com,54,FR,2023-07-03,pro,33.22,yes,2023-08-08 07:36:14
+1369,Bora Vural,bora.vural369@example.com,40,US,2024-01-20,pro,31.74,yes,2024-02-12 17:56:53
+1370,Cem Cakir,cem.cakir370@example.com,58,US,2023-12-09,free,9.43,no,2024-01-23 14:49:12
+1371,Lale Lacin,lale.lacin371@example.com,37,IT,2024-07-10,team,93.30,yes,2024-07-28 21:13:39
+1372,Ece Tekin,ece.tekin372@example.com,49,FR,2023-01-17,basic,21.13,yes,2023-02-11 13:48:06
+1373,Tuna Ozkan,tuna.ozkan373@example.com,57,GB,2023-03-31,pro,41.73,yes,2023-06-28 12:41:52
+1374,Ilke Ince,ilke.ince374@example.com,49,IT,2023-08-25,free,6.92,yes,2023-09-16 21:36:06
+1375,Jale Uslu,jale.uslu375@example.com,64,GB,2023-10-30,basic,14.41,yes,2023-12-06 15:20:37
+1376,Cem Demir,cem.demir376@example.com,66,GB,2023-12-07,free,4.48,yes,2024-02-21 07:56:41
+1377,Veli Ince,veli.ince377@example.com,27,DE,2024-03-22,free,3.99,no,2024-06-03 20:20:49
+1378,Veli Nalbant,veli.nalbant378@example.com,66,TR,2023-03-16,free,13.86,yes,2023-06-12 21:46:36
+1379,Ada Ozkan,ada.ozkan379@example.com,24,FR,2024-08-04,team,91.05,yes,2024-09-13 21:42:09
+1380,Umut Fidan,umut.fidan380@example.com,26,US,2023-08-26,basic,14.81,yes,2023-11-04 00:52:16
+1381,Tuna Vural,tuna.vural381@example.com,abc,NL,2023-03-17,team,81.58,yes,2023-05-26 02:48:45
+1382,Mert Halic,mert.halic382@example.com,59,US,2023-08-27,basic,19.53,no,2023-11-16 18:12:53
+1383,Yaren Nalbant,yaren.nalbant383@example.com,58,NL,2023-08-04,free,14.99,yes,2023-11-23 18:46:20
+1384,Ilke Fidan,ilke.fidan384@example.com,58,TR,2024-09-07,team,85.32,yes,2024-10-06 13:46:49
+1385,Bora Vural,bora.vural385@example.com,59,TR,2023-01-27,free,1.06,no,2023-01-29 23:33:32
+1386,Hakan Erdem,hakan.erdem386@example.com,62,TR,2023-11-05,pro,33.46,yes,2024-01-26 14:20:18
+1387,Lale Sahin,lale.sahin387@example.com,41,,2024-10-25,pro,30.89,yes,2024-11-27 01:35:05
+1388,Ada Cakir,ada-at-example.com,41,DE,2024-08-17,pro,41.69,yes,2024-10-15 05:17:52
+1389,Mert Erdem,mert.erdem389@example.com,53,DE,2024-11-18,free,0.22,no,2025-01-28 12:04:59
+1390,Rana Nalbant,rana.nalbant390@example.com,41,NL,2024-03-08,team,82.91,yes,2024-05-12 23:50:53
+1391,Lale Tekin,lale.tekin391@example.com,53,IT,2024-09-29,free,4.79,no,2024-10-21 01:54:10
+1391,Lale Tekin,lale.tekin391@example.com,53,IT,2024-09-29,free,4.79,no,2024-10-21 01:54:10
+1392,Jale Cakir,jale.cakir392@example.com,56,FR,2023-11-26,pro,32.15,yes,2024-02-16 20:33:20
+1393,Arda Erdem,arda.erdem393@example.com,40,DE,2023-04-12,free,2.32,yes,2023-04-27 01:15:34
+1394,Selin Uslu,selin.uslu394@example.com,51,ES,2024-11-11,basic,13.73,yes,2025-02-27 03:38:02
+1395,Cem Balci,cem.balci395@example.com,59,ES,2024-06-27,team,85.61,yes,2024-08-22 18:01:36
+1396,Ece Demir,ece.demir396@example.com,48,DE,2024-09-13,pro,43.46,yes,2025-01-10 12:17:22
+1397,Ilke Demir,ilke.demir397@example.com,28,DE,2024-11-18,pro,40.52,no,2025-03-01 06:39:35
+1398,Zeki Aksoy,zeki.aksoy398@example.com,50,GB,2024-08-12,team,82.57,yes,2024-11-04 04:18:41
+1399,Jale Vural,jale.vural399@example.com,49,US,2024-02-05,free,6.46,no,2024-05-25 13:19:29
+1400,Gul Fidan,gul.fidan400@example.com,55,NL,2023-03-07,free,0.26,yes,2023-06-28 18:12:28
+1401,Ece Gunes,ece.gunes401@example.com,30,NL,2023-04-27,team,79.57,yes,2023-05-08 05:25:50
+1402,Defne Mutlu,defne.mutlu402@example.com,60,IT,2024-10-20,platinum,31.48,yes,2025-01-28 02:27:30
+1403,Tuna Kaya,tuna.kaya403@example.com,26,US,2023-06-17,team,82.28,yes,2023-07-28 09:53:04
+1404,Pelin Ozkan,pelin.ozkan404@example.com,41,ES,2024-08-29,pro,n/a,yes,2024-11-07 14:30:31
+1405,Ada Nalbant,ada.nalbant405@example.com,65,ES,2023-08-04,free,7.76,no,2023-09-13 18:50:03
+1406,Umut Lacin,umut.lacin406@example.com,34,US,2023-01-28,free,10.80,yes,2023-05-22 15:54:12
+1407,Kaan Polat,kaan.polat407@example.com,24,ES,2023-10-27,pro,35.07,yes,2023-10-28 03:12:56
+1408,Oya Yilmaz,oya.yilmaz408@example.com,24,GB,2024-08-02,team,85.25,yes,2024-10-27 02:27:26
+1409,Beril Ince,beril.ince409@example.com,32,NL,2024-08-29,free,13.68,yes,2024-10-07 14:58:27
+1410,Yaren Tekin,yaren.tekin410@example.com,55,DE,2023-05-27,pro,39.42,no,2023-07-25 18:58:07
+1411,Veli Cakir,veli.cakir411@example.com,30,FR,2024-06-28,pro,36.72,maybe,2024-09-05 23:43:07
+1412,Hakan Aksoy,hakan.aksoy412@example.com,-3,GB,2024-03-14,free,2.84,no,2024-06-11 20:25:07
+1413,Bora Vural,,47,TR,2024-10-02,pro,42.48,yes,2024-10-31 06:48:19
+1414,Cem Gunes,cem.gunes414@example.com,44,TR,2023-05-20,pro,40.67,no,2023-06-06 16:22:56
+1415,Rana Aksoy,rana.aksoy415@example.com,43,NL,2024-10-07,basic,22.11,no,2025-01-25 12:10:32
+1416,Veli Balci,veli.balci416@example.com,58,FR,2024-10-25,pro,41.18,yes,2024-12-08 02:03:27
+1417,Cem Sahin,cem.sahin417@example.com,48,DE,2023-08-06,pro,43.80,yes,2023-10-26 12:08:36
+1418,Ilke Ince,ilke.ince418@example.com,23,NL,2023-04-13,basic,19.76,yes,2023-06-04 13:54:48
+1419,Mert Nalbant,mert.nalbant419@example.com,62,NL,2024-08-31,free,7.73,no,2024-10-31 20:14:39
+1420,Gul Lacin,gul.lacin420@example.com,57,US,2024-04-23,pro,29.21,yes,2024-08-17 14:42:09
+1421,Jale Gunes,jale.gunes421@example.com,63,US,2024-06-10,free,6.48,yes,2024-09-26 01:45:26
+1422,Mert Kaya,mert.kaya422@example.com,64,US,2023-03-26,pro,31.31,yes,2023-07-23 17:52:09
+1423,Kaan Aksoy,kaan.aksoy423@example.com,43,TR,2023-04-11,basic,11.83,yes,2023-04-28 16:24:26
+1424,Defne Lacin,defne.lacin424@example.com,25,NL,2023-11-17,team,92.08,yes,2024-03-15 13:38:52
+1425,Beril Mutlu,beril.mutlu425@example.com,39,GB,2023-09-14,team,83.90,yes,2023-12-26 00:47:34
+1426,Rana Uslu,rana.uslu426@example.com,,ES,2023-10-30,basic,12.10,yes,2023-12-15 21:50:18
+1427,Kaan Sahin,kaan.sahin427@example.com,63,TR,2024-05-16,basic,21.67,yes,2024-06-12 22:27:50
+1428,Gul Halic,gul.halic428@example.com,48,TR,2024-02-08,team,91.73,no,2024-05-24 22:48:43
+1429,Ilke Gunes,ilke.gunes429@example.com,35,GB,2024-01-25,free,6.93,yes,2024-04-09 06:19:23
+1430,Mert Uslu,mert.uslu430@example.com,35,,2023-02-05,free,6.28,yes,2023-05-29 13:49:41
+1431,Umut Ozkan,umut.ozkan431@example.com,29,IT,2024-08-31,pro,43.74,yes,2024-11-30 20:19:21
+1432,Nil Polat,nil.polat432@example.com,57,IT,2024-11-14,free,10.99,yes,2024-11-30 05:17:15
+1433,Beril Ozkan,beril.ozkan433@example.com,31,ES,2024-05-28,pro,41.34,yes,2024-08-01 14:36:39
+1434,Kaan Ince,kaan.ince434@example.com,32,FR,2023-05-10,pro,41.54,yes,2023-06-20 16:43:10
+1435,Beril Cakir,beril.cakir435@example.com,57,TR,2023-10-23,team,88.04,no,2024-01-07 13:04:05
+1436,Zeki Demir,zeki.demir436@example.com,63,TR,2023-06-17,free,2.80,yes,2023-07-27 18:29:06
+1437,Lale Tekin,lale.tekin437@example.com,26,IT,2023-03-01,basic,15.92,yes,2023-05-19 06:07:33
+1438,Zeki Mutlu,zeki.mutlu438@example.com,59,NL,2024-04-29,free,7.90,no,2024-04-29 15:33:52
+1439,Lale Mutlu,lale.mutlu439@example.com,27,IT,2023-06-03,free,9.83,yes,2023-06-15 11:59:20
+1440,Oya Cakir,oya.cakir440@example.com,28,ES,2023-06-30,pro,42.17,yes,2023-07-11 09:51:27
+1441,Gul Ince,gul.ince441@example.com,37,TR,2023-08-10,pro,33.24,no,2023-10-09 14:40:08
+1442,Rana Kaya,rana.kaya442@example.com,44,GB,2023-02-25,team,91.94,yes,2023-04-04 03:47:21
+1443,Beril Nalbant,beril.nalbant443@example.com,45,DE,2023-03-31,free,0.57,yes,2023-04-25 16:54:58
+1444,Yaren Mutlu,yaren.mutlu444@example.com,66,FR,2024-06-17,free,12.35,yes,2024-08-29 19:33:23
+1445,Kaan Nalbant,kaan.nalbant445@example.com,29,GB,24/02/2024,pro,29.85,yes,2024-04-21 04:13:57
+1445,Kaan Nalbant,kaan.nalbant445@example.com,29,GB,24/02/2024,pro,29.85,yes
+1446,Selin Aksoy,selin.aksoy446@example.com,31,ES,2023-01-12,basic,21.74,yes,2023-03-26 20:54:10
+1447,Ece Ince,ece.ince447@example.com,36,US,2024-01-28,basic,16.78,yes,2024-04-09 23:12:35
+1448,Mert Mutlu,mert.mutlu448@example.com,26,ES,2023-02-20,free,0.86,yes,2023-04-23 21:55:49
+1449,Ada Vural,ada.vural449@example.com,50,TR,2024-11-07,basic,12.60,yes,2024-12-08 14:01:39
+1450,Firat Ozkan,firat.ozkan450@example.com,63,US,2023-05-20,basic,19.23,yes,2023-08-27 01:21:31
+1451,Rana Lacin,rana.lacin451@example.com,45,NL,2024-02-02,pro,38.41,yes,2024-03-23 08:32:49
+1452,Nil Cakir,nil.cakir452@example.com,N/A,NL,2024-09-12,pro,34.06,yes,2024-12-08 12:23:16
+1453,Lale Nalbant,lale@example,25,GB,2023-07-25,basic,13.39,yes,2023-09-10 21:28:14
+1454,Nil Tekin,nil.tekin454@example.com,24,IT,2024-09-17,pro,33.92,no,2024-09-28 00:28:14
+1455,Arda Mutlu,arda.mutlu455@example.com,23,DE,2023-08-14,pro,32.28,yes,2023-10-17 17:56:45
+1456,Tuna Balci,tuna.balci456@example.com,45,TR,2024-06-10,free,2.30,yes,2024-09-25 17:45:35
+1457,Yaren Nalbant,yaren.nalbant457@example.com,39,GB,2023-08-04,basic,13.86,yes,2023-08-10 07:36:01
+1458,Bora Demir,bora.demir458@example.com,31,DE,2024-07-16,free,9.14,yes,2024-09-22 22:08:03
+1459,Rana Fidan,rana.fidan459@example.com,49,DE,2024-05-03,team,92.59,yes,2024-06-11 15:09:56
+1460,Firat Vural,firat.vural460@example.com,30,DE,2023-09-11,free,10.67,yes,2023-12-29 15:12:04
+1461,Rana Demir,rana.demir461@example.com,26,DE,2024-06-11,free,2.20,yes,2024-10-04 03:49:03
+1462,Zeki Polat,zeki.polat462@example.com,52,IT,2023-05-01,team,82.04,yes,2023-08-02 04:48:53
+1463,Yaren Nalbant,yaren.nalbant463@example.com,27,DE,2024-03-03,team,92.08,no,2024-04-17 19:42:23
+1464,Rana Fidan,rana.fidan464@example.com,54,NL,2024-09-14,basic,11.00,yes,2024-12-15 04:57:27
+1465,Firat Sahin,firat.sahin465@example.com,28,ES,2024-08-05,free,13.47,yes,2024-11-10 20:26:56
+1466,Defne Cakir,defne.cakir466@example.com,27,US,2024-07-20,team,91.57,yes,2024-11-14 16:12:15
+1467,Gul Lacin,gul.lacin467@example.com,36,TR,2024-11-27,free,8.54,no,2025-02-25 09:06:18
+1468,Umut Aksoy,umut.aksoy468@example.com,26,NL,2024-10-22,pro,33.29,yes,2024-12-01 01:07:35
+1469,Jale Ozkan,jale.ozkan469@example.com,66,TR,2023-10-09,platinum,36.95,yes,2023-11-16 07:12:25
+1470,Kaan Fidan,kaan.fidan470@example.com,43,IT,2024-02-21,basic,17.93,no,2024-03-07 09:23:18
+1471,Cem Mutlu,cem.mutlu471@example.com,36,GB,2023-04-03,basic,17.88,yes,2023-05-10 00:21:08
+1472,Bora Ozkan,,55,ES,2023-04-02,team,87.89,no,2023-06-22 07:43:53
+1473,Cem Demir,cem.demir473@example.com,54,,2024-01-16,team,92.38,yes,2024-02-21 16:18:27
+1474,Ada Uslu,ada.uslu474@example.com,24,GB,2023-12-31,free,12.12,yes,2024-04-07 17:05:45
+1475,Veli Demir,veli.demir475@example.com,60,NL,2023-11-05,pro,42.80,yes,2023-12-16 05:14:59
+1476,Hakan Vural,hakan.vural476@example.com,62,FR,2024-08-30,free,5.08,yes,2024-11-06 18:39:53
+1477,Nil Lacin,nil.lacin477@example.com,51,ES,2023-01-26,basic,17.09,yes,2023-04-17 14:57:20
+1478,Ece Gunes,ece.gunes478@example.com,62,FR,2024-05-23,free,3.95,yes,2024-09-06 12:35:11
+1479,Umut Aksoy,umut.aksoy479@example.com,34,GB,2024-10-04,pro,43.46,yes,2024-11-11 06:03:02
+1480,Oya Gunes,oya.gunes480@example.com,64,IT,2023-10-25,basic,99999.00,yes,2024-01-12 08:51:30
+1481,Yaren Yilmaz,yaren.yilmaz481@example.com,36,NL,2023-10-04,basic,17.09,yes,2023-11-17 16:06:46
+1482,Arda Cakir,arda.cakir482@example.com,28,ES,2024-10-26,team,85.80,yes,2024-11-20 15:52:26
+1483,Jale Gunes,jale.gunes483@example.com,45,DE,2023-12-30,free,3.03,yes,2024-01-19 12:19:42
+1484,Lale Fidan,lale.fidan484@example.com,52,NL,2023-12-15,free,8.60,yes,2024-01-26 10:56:55
+1485,Yaren Aksoy,yaren-at-example.com,54,NL,2023-08-02,team,92.86,no,2023-11-21 13:06:06
+1486,Rana Gunes,rana.gunes486@example.com,44,IT,2024-10-08,team,87.24,yes,2024-11-27 12:35:15
+1487,Nil Ozkan,nil.ozkan487@example.com,36,NL,2023-02-13,pro,32.18,no,2023-04-07 00:32:07
+1488,Defne Vural,defne.vural488@example.com,61,GB,2023-02-26,free,11.67,yes,2023-04-22 17:09:03
+1489,Beril Gunes,beril.gunes489@example.com,47,DE,2024-05-10,team,89.88,yes,2024-09-02 15:34:37
+1490,Nil Erdem,nil.erdem490@example.com,32,DE,2023-02-24,pro,41.75,yes,2023-03-05 23:46:57
+1491,Lale Lacin,lale.lacin491@example.com,57,ES,2023-09-02,basic,14.99,no,2023-12-13 10:44:00
+1492,Defne Lacin,defne.lacin492@example.com,40,FR,2024-05-24,free,2.16,yes,2024-07-04 15:55:15
+1493,Mert Cakir,mert.cakir493@example.com,54,IT,2023-01-04,free,1.59,yes,2023-04-27 22:46:28
+1494,Gul Sahin,gul.sahin494@example.com,50,GB,2024-08-07,basic,23.22,yes,2024-11-08 06:46:06
+1495,Defne Cakir,defne.cakir495@example.com,49,DE,2024-09-30,basic,15.23,no,2024-10-21 06:37:13
+1496,Lale Kaya,lale.kaya496@example.com,22,DE,2024-07-10,pro,37.85,yes,2024-09-05 04:05:49
+1497,Yaren Halic,yaren.halic497@example.com,,IT,2023-09-04,pro,33.12,yes,2023-09-15 09:13:20
+1498,Yaren Uslu,yaren.uslu498@example.com,41,GB,2023-02-21,free,11.29,yes,2023-03-22 03:40:19
+1499,Bora Nalbant,bora.nalbant499@example.com,43,FR,2024-07-04,team,85.13,no,2024-07-10 18:23:11
+1500,Rana Fidan,rana.fidan500@example.com,66,GB,2023-02-21,pro,42.55,yes,2023-04-18 18:40:50
+1501,Lale Kaya,lale.kaya501@example.com,45,IT,2023-07-02,basic,23.40,yes,2023-08-25 00:46:02
+1502,Mert Fidan,mert.fidan502@example.com,31,NL,2024-06-06,free,8.26,yes,2024-06-28 09:36:26
+1503,Defne Vural,defne.vural503@example.com,49,DE,2023-10-12,pro,39.68,no,2023-11-12 08:28:53
+1504,Kaan Aksoy,kaan.aksoy504@example.com,31,DE,2023-07-08,team,83.09,yes,2023-07-22 09:12:57
+1505,Rana Ince,rana.ince505@example.com,52,GB,2024-13-45,team,n/a,yes,2023-12-09 13:30:45
+1506,Kaan Yilmaz,kaan.yilmaz506@example.com,53,ES,2024-06-29,free,11.24,yes,2024-10-04 06:44:02
+1507,Defne Halic,defne.halic507@example.com,51,ES,2023-03-19,team,84.62,yes,2023-04-27 03:47:00
+1508,Arda Uslu,arda.uslu508@example.com,abc,DE,2023-10-05,basic,13.67,yes,2023-12-13 01:24:47
+1509,Lale Cakir,lale.cakir509@example.com,28,FR,2024-01-07,pro,33.59,yes,2024-04-20 07:25:58
+1510,Yaren Fidan,yaren.fidan510@example.com,46,IT,2024-01-08,pro,43.52,yes,2024-02-01 10:01:04
+1511,Pelin Balci,pelin.balci511@example.com,43,US,2023-03-30,pro,29.31,yes,2023-05-27 08:11:22
+1512,Ada Tekin,ada.tekin512@example.com,45,GB,2023-07-01,pro,43.77,yes,2023-07-20 13:49:04
+1513,Ece Ince,ece.ince513@example.com,43,US,2024-10-01,pro,42.01,no,2025-01-06 18:01:59
+1514,Tuna Erdem,tuna.erdem514@example.com,58,ES,2023-12-27,pro,30.30,yes,2024-03-03 22:53:40
+1515,Bora Gunes,bora.gunes515@example.com,57,TR,2023-06-04,free,9.54,yes,2023-06-21 01:18:21
+1516,Oya Polat,oya.polat516@example.com,29,,2023-05-03,team,93.08,yes,2023-05-26 15:09:22
+1517,Tuna Polat,tuna.polat517@example.com,58,FR,2023-10-13,basic,15.28,yes,2023-11-15 06:06:31
+1518,Ilke Lacin,ilke.lacin518@example.com,27,US,2024-01-22,team,82.33,yes,2024-02-23 09:50:41
+1519,Ada Tekin,ada.tekin519@example.com,43,NL,2023-10-17,basic,18.86,yes,2023-11-29 04:38:46
+1520,Tuna Vural,tuna.vural520@example.com,50,GB,2024-03-13,free,12.17,yes,2024-03-18 12:23:38
+1521,Defne Lacin,defne.lacin521@example.com,54,US,2024-08-22,pro,30.29,yes,2024-10-19 23:35:49
+1522,Nil Tekin,nil.tekin522@example.com,26,GB,2023-09-17,pro,40.44,yes,2023-11-19 17:28:44
+1523,Gul Polat,gul.polat523@example.com,56,NL,2023-11-14,basic,20.41,yes,2023-12-30 07:35:48
+1524,Jale Yilmaz,jale.yilmaz524@example.com,63,ES,2024-06-09,free,4.58,yes,2024-06-18 18:00:53
+1525,Oya Erdem,oya.erdem525@example.com,34,TR,2024-09-13,pro,34.77,yes,2024-11-17 04:42:08
+1526,Ilke Lacin,ilke.lacin526@example.com,59,ES,2023-02-16,free,2.38,no,2023-02-24 02:14:51
+1527,Gul Balci,gul.balci527@example.com,35,TR,2024-04-21,free,8.20,yes,2024-05-28 06:22:24
+1528,Bora Polat,bora.polat528@example.com,35,DE,2024-07-25,pro,41.81,no,2024-08-20 04:37:45
+1529,Tuna Nalbant,tuna.nalbant529@example.com,23,FR,2023-08-28,free,6.17,yes,2023-10-13 22:11:49
+1530,Beril Ozkan,beril.ozkan530@example.com,42,DE,2024-02-06,pro,40.65,yes,2024-05-25 03:10:15
+1531,Bora Vural,,46,NL,2023-02-10,pro,37.00,yes,2023-06-08 05:16:31
+1531,Bora Vural,,46,NL,2023-02-10,pro,37.00,yes,2023-06-08 05:16:31,extra
+1532,Oya Ozkan,oya.ozkan532@example.com,60,TR,2024-09-30,pro,42.33,yes,2024-11-15 22:23:40
+1533,Umut Gunes,umut.gunes533@example.com,54,FR,2024-10-25,basic,11.97,no,2025-01-22 03:14:44
+1534,Ada Balci,ada.balci534@example.com,44,IT,19/04/2024,free,0.98,yes,2024-05-16 08:11:06
+1535,Beril Halic,beril.halic535@example.com,22,TR,2023-01-24,free,3.70,yes,2023-03-25 03:05:09
+1536,Defne Kaya,defne.kaya536@example.com,52,ES,2023-09-02,platinum,84.90,yes,2023-09-26 20:59:22
+1537,Mert Fidan,mert.fidan537@example.com,59,ES,2024-08-20,free,3.30,yes,2024-10-04 00:31:53
+1538,Ilke Tekin,ilke.tekin538@example.com,63,US,2023-09-06,basic,20.76,yes,2023-11-06 20:38:06
+1539,Bora Erdem,bora.erdem539@example.com,32,NL,2023-10-01,free,7.26,yes,2023-11-06 00:59:44
+1540,Rana Sahin,rana.sahin540@example.com,45,IT,2024-02-02,basic,9.07,yes,2024-04-30 18:38:48
+1541,Hakan Ince,hakan.ince541@example.com,22,FR,2024-05-24,team,87.95,yes,2024-06-23 18:31:13
+1542,Zeki Aksoy,zeki.aksoy542@example.com,31,TR,2024-02-04,basic,13.33,yes,2024-03-01 18:00:28
+1543,Ece Polat,ece.polat543@example.com,47,TR,2024-04-05,free,1.78,no,2024-07-25 12:55:22
+1544,Umut Mutlu,umut.mutlu544@example.com,52,IT,2024-08-21,free,3.27,yes,2024-10-31 01:06:48
+1545,Mert Halic,mert.halic545@example.com,23,ES,2024-03-04,team,90.56,yes,2024-03-19 00:23:38
+1546,Cem Uslu,cem.uslu546@example.com,63,TR,2024-11-30,pro,40.30,yes,2025-03-10 05:57:35
+1547,Rana Halic,rana.halic547@example.com,54,TR,2024-07-28,free,13.37,yes,2024-10-19 11:31:53
+1548,Lale Tekin,lale.tekin548@example.com,30,FR,2023-01-25,team,89.82,maybe,2023-05-15 16:04:47
+1549,Selin Lacin,selin.lacin549@example.com,23,FR,2024-05-17,free,8.81,no,2024-05-26 13:00:23
+1550,Mert Yilmaz,mert.yilmaz550@example.com,33,US,2024-03-18,team,85.51,yes,2024-05-07 16:38:21
+1551,Firat Demir,firat.demir551@example.com,51,GB,2023-09-03,pro,34.48,yes,2023-10-14 03:58:44
+1552,Rana Gunes,rana.gunes552@example.com,22,TR,2023-11-20,pro,42.32,yes,2023-12-18 03:49:36
+1553,Hakan Aksoy,hakan.aksoy553@example.com,65,NL,2024-06-10,free,5.59,no,2024-09-03 19:05:25
+1554,Arda Cakir,arda.cakir554@example.com,66,IT,2023-11-12,basic,20.32,yes,2023-12-14 05:32:42
+1555,Cem Aksoy,cem.aksoy555@example.com,58,US,2024-11-10,pro,30.79,yes,2024-11-12 13:59:22
+1556,Umut Demir,umut.demir556@example.com,25,ES,2024-05-18,pro,36.00,yes,2024-06-03 09:28:21
+1556,Umut Demir,umut.demir556@example.com,25,ES,2024-05-18,pro,36.00,yes,2024-06-03 09:28:21
+1557,Hakan Sahin,hakan.sahin557@example.com,45,ES,2023-11-07,free,3.84,yes,2023-11-07 06:45:39
+1558,Gul Uslu,gul.uslu558@example.com,62,TR,2023-07-09,pro,31.78,no,2023-08-13 12:07:20
+1559,Veli Aksoy,veli.aksoy559@example.com,50,,2023-06-26,free,14.85,yes,2023-09-14 18:31:37
+1560,Selin Cakir,selin.cakir560@example.com,25,FR,2024-06-29,basic,12.21,yes,2024-07-26 21:21:23
+1561,Kaan Vural,kaan.vural561@example.com,61,DE,2024-01-02,basic,19.19,yes,2024-02-01 18:54:10
+1562,Hakan Polat,hakan.polat562@example.com,45,FR,2023-08-27,free,4.06,no,2023-09-25 18:25:57
+1563,Beril Aksoy,beril.aksoy563@example.com,34,GB,2023-12-08,pro,40.63,yes,2023-12-30 13:21:43
+1564,Oya Halic,oya.halic564@example.com,37,US,2023-08-02,team,82.55,yes,2023-09-08 22:14:49
+1565,Lale Ozkan,lale.ozkan565@example.com,N/A,NL,2024-01-30,pro,37.61,yes,2024-02-16 17:14:14
+1566,Rana Yilmaz,rana.yilmaz566@example.com,55,TR,2023-09-07,pro,43.10,yes,2023-09-22 19:30:24
+1567,Arda Cakir,arda.cakir567@example.com,22,US,2023-05-21,free,5.00,yes,2023-06-20 04:10:27
+1568,Beril Sahin,beril.sahin568@example.com,,US,2024-05-16,pro,36.10,yes,2024-06-07 20:35:22
+1569,Yaren Demir,yaren.demir569@example.com,32,TR,2023-10-22,pro,42.85,no,2024-01-09 18:04:54
+1570,Cem Fidan,cem.fidan570@example.com,32,NL,2023-01-03,free,8.14,yes,2023-02-10 00:37:51
+1571,Umut Tekin,umut.tekin571@example.com,58,TR,2023-06-15,pro,36.24,yes,2023-10-01 20:50:36
+1572,Umut Yilmaz,umut.yilmaz572@example.com,50,IT,2023-11-30,free,14.87,yes,2024-01-09 22:45:56
+1573,Ilke Erdem,ilke.erdem573@example.com,64,FR,2023-07-25,team,91.07,no,2023-09-10 10:11:34
+1574,Rana Vural,rana.vural574@example.com,46,DE,2023-07-28,basic,17.81,yes,2023-08-30 00:57:58
+1575,Beril Yilmaz,beril.yilmaz575@example.com,34,TR,2024-05-12,basic,13.79,yes,2024-05-19 21:50:42
+1576,Ece Ince,ece.ince576@example.com,62,NL,2023-12-24,basic,22.41,yes,2024-01-06 03:37:01
+1577,Firat Aksoy,firat.aksoy577@example.com,45,ES,2024-04-01,basic,21.77,yes,2024-07-28 13:20:56
+1578,Nil Ince,nil.ince578@example.com,62,GB,2023-08-28,basic,23.12,yes,2023-11-01 16:48:58
+1579,Pelin Balci,pelin.balci579@example.com,65,IT,2024-07-28,team,79.23,yes,2024-07-29 07:23:30
+1580,Selin Balci,selin.balci580@example.com,57,US,2023-09-19,basic,15.65,yes,2023-11-23 11:56:59
+1581,Ece Halic,ece.halic581@example.com,31,DE,2023-04-14,pro,38.13,no,2023-07-05 02:36:19
+1582,Beril Fidan,beril-at-example.com,52,ES,2024-05-20,pro,43.15,yes,2024-07-14 10:47:39
+1583,Gul Gunes,gul.gunes583@example.com,53,DE,2024-05-06,basic,22.34,yes,2024-06-10 15:25:56
+1584,Ece Demir,ece.demir584@example.com,65,US,2024-09-05,team,91.67,no,2024-09-22 08:15:35
+1585,Arda Nalbant,arda.nalbant585@example.com,26,FR,2024-07-18,team,90.21,yes,2024-11-10 05:57:56
+1586,Pelin Cakir,pelin.cakir586@example.com,45,US,2023-11-15,pro,39.34,yes,2023-11-19 22:45:02
+1587,Ece Nalbant,ece.nalbant587@example.com,44,IT,2023-06-02,pro,32.57,yes,2023-09-11 12:00:23
+1588,Bora Ince,bora.ince588@example.com,57,TR,2023-10-09,team,86.08,yes,2023-11-04 20:39:55
+1589,Zeki Cakir,zeki.cakir589@example.com,24,FR,2023-01-21,free,5.26,yes,2023-05-20 11:05:06
+1590,Ilke Nalbant,,39,IT,2024-03-31,basic,16.05,yes,2024-05-26 09:17:52
+1591,Ece Balci,ece.balci591@example.com,50,GB,2024-05-08,pro,39.45,no,2024-05-15 12:02:35
+1592,Pelin Kaya,pelin.kaya592@example.com,53,NL,2023-07-13,basic,21.95,yes,2023-07-15 19:41:33
+1593,Ilke Ozkan,ilke.ozkan593@example.com,41,NL,2024-09-05,team,79.72,no,2024-11-21 19:07:06
+1594,Pelin Polat,pelin.polat594@example.com,58,GB,2024-06-11,pro,37.60,yes,2024-09-11 15:23:50
+1595,Tuna Tekin,tuna.tekin595@example.com,55,US,2023-12-11,basic,20.44,yes,2024-02-09 15:35:07
+1596,Bora Demir,bora.demir596@example.com,41,IT,2024-06-20,team,82.73,no,2024-09-24 14:45:54
+1597,Yaren Ozkan,yaren.ozkan597@example.com,43,ES,2024-06-08,pro,31.04,yes,2024-08-16 16:38:02
+1598,Pelin Polat,pelin.polat598@example.com,64,NL,2024-10-20,free,0.28,yes,2025-02-03 13:05:33
+1599,Rana Cakir,rana.cakir599@example.com,31,ES,2024-03-29,team,83.11,yes,2024-06-05 08:50:38
+1100,Kaan Vural,kaan.vural600@example.com,22,IT,2024-07-23,team,83.01,yes,2024-08-24 00:10:51
+1601,Nil Halic,nil.halic601@example.com,30,DE,2023-06-13,basic,15.16,yes,2023-09-22 09:43:53
+1602,Yaren Mutlu,yaren.mutlu602@example.com,24,,2023-03-03,free,5.57,yes,2023-04-29 08:57:53
+1603,Yaren Nalbant,yaren.nalbant603@example.com,57,FR,2024-01-05,platinum,8.36,yes,2024-01-14 20:11:45
+1604,Hakan Aksoy,hakan@example,30,ES,2024-07-22,pro,29.21,yes,2024-08-26 18:28:33
+1605,Selin Lacin,selin.lacin605@example.com,37,TR,2023-02-20,basic,21.32,yes,2023-04-19 11:51:41
+1606,Gul Yilmaz,gul.yilmaz606@example.com,24,FR,2024-10-13,free,n/a,yes,2024-10-22 02:20:06
+1607,Rana Vural,rana.vural607@example.com,46,GB,2023-09-30,basic,22.95,no,2024-01-05 22:43:24
+1608,Zeki Mutlu,zeki.mutlu608@example.com,53,NL,2023-11-12,basic,13.82,yes,2023-12-28 13:28:36
+1609,Tuna Lacin,tuna.lacin609@example.com,29,US,2023-12-12,team,81.02,no,2024-02-13 17:01:02
+1610,Zeki Sahin,zeki.sahin610@example.com,36,TR,2023-12-12,free,4.12,no,2024-02-17 20:07:20
+1611,Rana Tekin,rana.tekin611@example.com,28,NL,2023-07-07,pro,30.65,yes,2023-09-18 07:46:22
+1611,Rana Tekin,rana.tekin611@example.com,28,NL,2023-07-07,pro,30.65,yes,2023-09-18 07:46:22
+1612,Arda Aksoy,arda.aksoy612@example.com,45,IT,2024-05-18,pro,30.65,yes,2024-06-17 17:00:11
+1613,Veli Demir,veli.demir613@example.com,30,US,2023-08-10,team,90.04,yes,2023-10-23 00:49:48
+1614,Umut Polat,umut.polat614@example.com,51,ES,2024-01-12,pro,31.98,yes,2024-03-07 08:01:59
+1615,Arda Kaya,arda.kaya615@example.com,33,US,2023-02-02,pro,41.63,yes,2023-03-26 00:45:20
+1616,Mert Erdem,mert.erdem616@example.com,34,TR,2023-11-04,team,88.87,yes,2024-01-06 04:26:15
+1617,Bora Gunes,bora.gunes617@example.com,35,DE,2024-01-24,pro,38.49,yes,2024-05-03 00:21:14
+1618,Umut Ince,umut.ince618@example.com,46,IT,2024-05-19,basic,21.28,yes,2024-08-18 09:30:25
+1619,Oya Halic,oya.halic619@example.com,52,IT,2024-08-14,team,79.87,no,2024-11-03 13:25:27
+1620,Selin Erdem,selin.erdem620@example.com,34,US,2023-09-19,basic,16.42,yes,2023-12-13 09:30:06
+1621,Rana Demir,rana.demir621@example.com,23,FR,2024-03-04,team,92.02,no,2024-04-09 23:17:09
+1622,Lale Ince,lale.ince622@example.com,55,DE,2023-01-21,free,4.46,yes,2023-01-23 00:57:25
+1623,Ilke Kaya,ilke.kaya623@example.com,27,ES,28/02/2023,pro,43.73,yes,2023-05-02 05:20:34
+1624,Kaan Demir,kaan.demir624@example.com,24,IT,2024-06-10,team,79.43,yes,2024-09-13 22:47:06
+1625,Tuna Sahin,tuna.sahin625@example.com,56,IT,2023-08-23,pro,30.94,yes,2023-09-16 16:44:04
+1626,Lale Erdem,lale.erdem626@example.com,30,GB,2024-01-05,basic,17.98,yes,2024-02-10 20:48:15
+1627,Hakan Nalbant,hakan.nalbant627@example.com,66,NL,2023-02-16,basic,15.44,yes,2023-06-12 03:18:36
+1628,Arda Vural,arda.vural628@example.com,66,IT,2023-09-21,free,13.17,yes,2024-01-11 10:24:59
+1629,Ada Aksoy,ada.aksoy629@example.com,48,DE,2023-03-21,free,11.52,no,2023-06-27 03:31:18
+1630,Pelin Cakir,pelin.cakir630@example.com,50,IT,2024-01-23,team,83.59,yes,2024-05-10 16:56:00
+1631,Selin Sahin,selin.sahin631@example.com,25,US,2023-10-15,basic,17.98,no,2024-02-06 02:43:11
+1632,Lale Nalbant,lale.nalbant632@example.com,34,FR,2023-09-13,pro,43.07,yes,2023-10-11 22:38:49
+1633,Mert Balci,mert.balci633@example.com,34,ES,2024-02-29,team,87.60,no,2024-03-06 10:49:53
+1634,Rana Lacin,rana.lacin634@example.com,51,NL,2024-08-23,basic,11.34,yes,2024-10-05 05:05:01
+1635,Hakan Fidan,hakan.fidan635@example.com,abc,TR,2024-10-30,basic,20.22,yes,2024-11-23 17:49:58
+1636,Mert Nalbant,mert.nalbant636@example.com,27,NL,2024-08-21,pro,29.46,yes,2024-12-16 04:11:05
+1637,Lale Vural,lale.vural637@example.com,22,DE,2023-06-10,team,84.53,yes,2023-06-29 16:24:02
+1638,Firat Nalbant,firat.nalbant638@example.com,35,TR,2023-12-10,basic,20.69,yes,2024-03-22 18:56:35
+1639,Veli Erdem,veli.erdem639@example.com,,TR,2024-03-26,pro,41.20,yes,2024-04-20 12:28:16
+1640,Ada Vural,ada.vural640@example.com,44,GB,2024-10-13,team,86.60,yes,2025-01-26 06:42:55
