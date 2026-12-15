@@ -1,0 +1,15 @@
+{
+  "rules": [
+    { "column": "customer_id", "type": "not_null" },
+    { "column": "customer_id", "type": "unique" },
+    { "column": "email", "type": "not_null" },
+    { "column": "email", "type": "regex", "pattern": "^[a-z0-9._%+-]+@example\\.com$" },
+    { "column": "age", "type": "range", "min": 18, "max": 100 },
+    { "column": "country", "type": "enum", "values": ["TR", "DE", "NL", "FR", "GB", "US", "ES", "IT"], "severity": "warn" },
+    { "column": "signup_date", "type": "date_format", "format": "YYYY-MM-DD" },
+    { "column": "plan", "type": "enum", "values": ["free", "basic", "pro", "team"] },
+    { "column": "monthly_spend", "type": "range", "min": 0, "max": 500 },
+    { "column": "active", "type": "enum", "values": ["yes", "no"], "case_insensitive": true },
+    { "name": "last login is a timestamp", "column": "last_login", "type": "date_format", "format": "YYYY-MM-DD hh:mm:ss", "severity": "warn" }
+  ]
+}
