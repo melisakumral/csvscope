@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="88" viewBox="0 0 360 88" role="img" aria-label="csvscope">
+  <rect x="8" y="12" width="64" height="64" rx="15" fill="#1c2541"/>
+  <g fill="#f4eee2">
+    <rect x="19" y="23" width="11" height="11" rx="2.5"/><rect x="50" y="23" width="11" height="11" rx="2.5"/>
+    <rect x="19" y="38.5" width="11" height="11" rx="2.5"/><rect x="34.5" y="38.5" width="11" height="11" rx="2.5"/>
+    <rect x="34.5" y="54" width="11" height="11" rx="2.5"/><rect x="50" y="54" width="11" height="11" rx="2.5"/>
+  </g>
+  <rect x="34.5" y="23" width="11" height="11" rx="2.5" fill="#c4553a"/>
+  <rect x="50" y="38.5" width="11" height="11" rx="2.5" fill="#c9960f"/>
+  <rect x="19" y="54" width="11" height="11" rx="2.5" fill="#c4553a"/>
+  <text x="88" y="59" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="44" font-weight="600" letter-spacing="-1" fill="#1c2541">csv<tspan fill="#c4553a" font-style="italic">scope</tspan></text>
+</svg>
